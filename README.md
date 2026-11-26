@@ -1,3 +1,5 @@
+<img align="right" src="assets/stickers/like.webp" width="120" alt="A happy, blushing character giving a thumbs-up">
+
 # Bo Bunlong
 
 ### Cybersecurity Student · Penetration Testing · Purple Teaming
@@ -5,6 +7,8 @@
 Hi, I’m Bo Bunlong, a Year 2 student at the Cambodia Academy of Digital Technology (CADT), pursuing a Bachelor of Telecommunications and Networking with a specialization in Cybersecurity.
 
 I’m building my foundation through coursework and hands-on practice. I’m especially interested in penetration testing and purple teaming: understanding how systems can be attacked, then using that knowledge to improve detection and defense. I’m currently looking for an internship where I can learn from experienced teams and contribute as I grow.
+
+<img align="right" src="assets/stickers/holding_coffee.webp" width="135" alt="A calm character holding a cup of coffee">
 
 ## What I’m learning
 
@@ -34,8 +38,3 @@ Coursework and learning paths in progress are not presented as earned certificat
 - [Hack The Box](https://profile.hackthebox.com/profile/019f217f-66cf-700c-90e4-c303f4262e74)
 - [Email](mailto:lengbo777@gmail.com)
 
-## My signature stickers
-
-| Coffee break | Approved 👍 |
-|:---:|:---:|
-| <img src="assets/stickers/holding_coffee.webp" width="180" alt="A calm, half-lidded character holding a cup of coffee"> | <img src="assets/stickers/like.webp" width="180" alt="A blushing, happy character giving a thumbs-up"> |
