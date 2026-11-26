@@ -2,20 +2,35 @@
 
 ### Cybersecurity Student · Penetration Testing · Purple Teaming
 
-Hi, I’m Bo Bunlong, a Year 2 student at the Cambodia Academy of Digital Technology (CADT), pursuing a Bachelor of Telecommunications and Networking with a specialization in Cybersecurity.
-
-I’m building my foundation through coursework and hands-on practice. I’m especially interested in penetration testing and purple teaming: understanding how systems can be attacked, then using that knowledge to improve detection and defense. I’m currently looking for an internship where I can learn from experienced teams and contribute as I grow.
-
-<p align="right"><img src="assets/stickers/like.webp" width="110" alt="A happy, blushing character giving a thumbs-up"></p>
+<table>
+  <tr>
+    <td width="78%" valign="top">
+      <p>Hi, I’m Bo Bunlong, a Year 2 student at the Cambodia Academy of Digital Technology (CADT), pursuing a Bachelor of Telecommunications and Networking with a specialization in Cybersecurity.</p>
+      <p>I’m building my foundation through coursework and hands-on practice. I’m especially interested in penetration testing and purple teaming: understanding how systems can be attacked, then using that knowledge to improve detection and defense. I’m currently looking for an internship where I can learn from experienced teams and contribute as I grow.</p>
+    </td>
+    <td width="22%" align="center" valign="middle">
+      <img src="assets/stickers/like.webp" width="130" alt="A happy, blushing character giving a thumbs-up">
+    </td>
+  </tr>
+</table>
 
 ## What I’m learning
 
-- Network, web, and API security
-- Penetration testing in authorized labs and CTFs
-- Purple teaming, security monitoring, and detection engineering
-- Python, C, Bash, Linux, and networking tools
-
-<p align="right"><img src="assets/stickers/holding_coffee.webp" width="125" alt="A calm character holding a cup of coffee"></p>
+<table>
+  <tr>
+    <td width="78%" valign="top">
+      <ul>
+        <li>Network, web, and API security</li>
+        <li>Penetration testing in authorized labs and CTFs</li>
+        <li>Purple teaming, security monitoring, and detection engineering</li>
+        <li>Python, C, Bash, Linux, and networking tools</li>
+      </ul>
+    </td>
+    <td width="22%" align="center" valign="middle">
+      <img src="assets/stickers/holding_coffee.webp" width="145" alt="A calm character holding a cup of coffee">
+    </td>
+  </tr>
+</table>
 
 ## Tools and technologies
 
