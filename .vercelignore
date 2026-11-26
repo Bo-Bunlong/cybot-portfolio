@@ -9,7 +9,7 @@ js/admin.js
 backend/
 tests/
 scripts/
-previews/
+/previews/
 runtime/
 .vercel/
 .env*
