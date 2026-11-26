@@ -1,5 +1,3 @@
-<img align="right" src="assets/stickers/like.webp" width="120" alt="A happy, blushing character giving a thumbs-up">
-
 # Bo Bunlong
 
 ### Cybersecurity Student · Penetration Testing · Purple Teaming
@@ -8,7 +6,7 @@ Hi, I’m Bo Bunlong, a Year 2 student at the Cambodia Academy of Digital Techno
 
 I’m building my foundation through coursework and hands-on practice. I’m especially interested in penetration testing and purple teaming: understanding how systems can be attacked, then using that knowledge to improve detection and defense. I’m currently looking for an internship where I can learn from experienced teams and contribute as I grow.
 
-<img align="right" src="assets/stickers/holding_coffee.webp" width="135" alt="A calm character holding a cup of coffee">
+<p align="right"><img src="assets/stickers/like.webp" width="110" alt="A happy, blushing character giving a thumbs-up"></p>
 
 ## What I’m learning
 
@@ -16,6 +14,8 @@ I’m building my foundation through coursework and hands-on practice. I’m esp
 - Penetration testing in authorized labs and CTFs
 - Purple teaming, security monitoring, and detection engineering
 - Python, C, Bash, Linux, and networking tools
+
+<p align="right"><img src="assets/stickers/holding_coffee.webp" width="125" alt="A calm character holding a cup of coffee"></p>
 
 ## Tools and technologies
 
