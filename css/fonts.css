@@ -1,0 +1,22 @@
+/* TYPOGRAPHY — local, open-license fonts. No third-party font requests. */
+@font-face {
+  font-family: 'Oxanium';
+  src: url('../assets/fonts/Oxanium.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Onest';
+  src: url('../assets/fonts/Onest.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('../assets/fonts/BricolageGrotesque.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}

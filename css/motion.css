@@ -1,0 +1,88 @@
+/* INTERACTIONS — small, intentional movements inspired by Bo's reference.
+   Content stays visible without JavaScript. Reduced motion disables movement. */
+:root { --ease-out: cubic-bezier(.22, 1, .36, 1); }
+.header {
+  position: sticky;
+  top: 16px;
+  z-index: 30;
+  background: #102219ed;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 32px #0003;
+}
+nav a { position: relative; padding-block: 8px; transition: color .2s; }
+nav a::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--green);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .3s var(--ease-out);
+}
+nav a:hover::after, nav a[aria-current]::after { transform: scaleX(1); }
+.button, .credential-view, .project-site-link, .skills-button {
+  transition: transform .3s var(--ease-out), background-color .25s, box-shadow .25s;
+}
+.button { position: relative; overflow: hidden; }
+.button::before {
+  content: '';
+  position: absolute;
+  inset: -60% auto -60% -80%;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, #ffffff30, transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+}
+.button:focus-visible::before { animation: button-sweep .65s var(--ease-out); }
+.button:active, .credential-view:active, .skills-button:active { transform: translateY(0) scale(.98); }
+.portfolio-project, .credential-card, .education-card {
+  transition: transform .4s var(--ease-out), border-color .3s, box-shadow .4s;
+}
+#skills .skill-card { transition: transform .35s var(--ease-out), filter .3s; }
+#skills .skill-card img { transition: transform .4s var(--ease-out); }
+.project-media img { transition: transform .65s var(--ease-out); }
+.credential-preview::before, .credential-preview::after {
+  transition: width .35s var(--ease-out), height .35s var(--ease-out);
+}
+.credential-preview:focus-visible::before, .credential-preview:focus-visible::after {
+  width: 38px; height: 38px;
+}
+.certificate-close, .certificate-image-controls button { transition: background-color .2s, border-color .2s; }
+.certificate-close:hover, .certificate-image-controls button:not(:disabled):hover { background: #294b35; border-color: #8ab99a; }
+#certificate-dialog[open], #project-dialog[open] { animation: reader-enter .28s var(--ease-out); }
+#certificate-dialog[open]::backdrop, #project-dialog[open]::backdrop { animation: backdrop-enter .25s ease-out; }
+/* Focused content is always brought into view; focus rings are never animated away. */
+@media (hover: hover) and (pointer: fine) {
+  .button:hover::before { animation: button-sweep .65s var(--ease-out); }
+  .credential-view:hover, .project-site-link:hover, .skills-button:hover { transform: translateY(-3px); }
+  .portfolio-project:hover, .credential-card:hover, .education-card:hover {
+    transform: translateY(-5px);
+    border-color: #619976;
+    box-shadow: 0 18px 38px #0003;
+  }
+  #skills .skill-card:hover { transform: translateY(-5px); }
+  #skills .skill-card:hover img { transform: scale(1.08); }
+  .portfolio-project:hover .project-media img { transform: scale(1.035); }
+  .credential-preview:hover::before, .credential-preview:hover::after { width: 38px; height: 38px; }
+}
+@keyframes button-sweep { to { left: 140%; } }
+@keyframes reader-enter { from { opacity: 0; transform: translateY(12px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes backdrop-enter { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 640px) {
+  .header { top: 8px; }
+  .desktop-break { display: none; }
+  .hero-focus { font-size: 12px; letter-spacing: .015em; }
+  .hero-focus span { padding-inline: 2px; }
+  nav.open { animation: reader-enter .25s var(--ease-out); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .button:hover, .credential-view:hover, .project-site-link:hover, .skills-button:hover,
+  .portfolio-project:hover, .credential-card:hover, .education-card:hover,
+  #skills .skill-card:hover, #skills .skill-card:hover img, .portfolio-project:hover .project-media img {
+    transform: none;
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539 568" width="539" height="568">
+  <defs>
+    
+    <clipPath id="globe-clip">
+      <circle cx="230" cy="230" r="221" />
+    </clipPath>
+    
+    <mask id="globe-mask">
+      <rect x="0" y="0" width="539" height="568" fill="white" />
+      <path d="M 380 198 L 558 248 V 275 C 558 415 495 510 380 568 C 265 510 202 415 202 275 V 248 Z" fill="black" />
+    </mask>
+  </defs>
+
+  
+  <g mask="url(#globe-mask)" fill="none" stroke="#000000" stroke-width="19">
+    
+    <circle cx="230" cy="230" r="220.5" />
+
+    
+    <g clip-path="url(#globe-clip)">
+      
+      <line x1="230" y1="0" x2="230" y2="460" />
+      
+      <ellipse cx="230" cy="230" rx="121" ry="220.5" />
+      
+      <line x1="0" y1="230" x2="460" y2="230" />
+      
+      <path d="M 25 108 Q 230 132 435 108" />
+      <path d="M 25 352 Q 230 328 435 352" />
+    </g>
+  </g>
+
+  
+  <g>
+    
+    <path d="M 380 228.5 L 529.5 270.5 V 288 C 529.5 415 473 498 380 557.5 C 287 498 230.5 415 230.5 288 V 270.5 Z" fill="none" stroke="#000000" stroke-width="17" stroke-linejoin="miter" stroke-miterlimit="10" />
+
+    
+    <path d="M 380 264 L 496 296.5 V 298 C 496 402 450 471 380 519 Z" fill="#000000" />
+  </g>
+</svg>

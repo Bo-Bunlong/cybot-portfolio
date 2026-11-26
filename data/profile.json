@@ -1,0 +1,140 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "section": "skills",
+    "title": "Nmap",
+    "category": "Security Tools",
+    "summary": "",
+    "asset_url": "assets/icons/nmap_256x256.png",
+    "published": true,
+    "sort_order": 0
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "section": "skills",
+    "title": "Metasploit",
+    "category": "Security Tools",
+    "summary": "",
+    "asset_url": "assets/icons/metasploit_256x256.png",
+    "published": true,
+    "sort_order": 1
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "section": "skills",
+    "title": "Burp Suite",
+    "category": "Security Tools",
+    "summary": "",
+    "asset_url": "assets/icons/burpsuite_256x256.png",
+    "published": true,
+    "sort_order": 2
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "section": "skills",
+    "title": "Wireshark",
+    "category": "Security Tools",
+    "summary": "",
+    "asset_url": "assets/icons/wireshark_256x256.png",
+    "published": true,
+    "sort_order": 3
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "section": "skills",
+    "title": "Linux",
+    "category": "Systems & Networking",
+    "summary": "",
+    "asset_url": "assets/icons/linux_256x256.png",
+    "published": true,
+    "sort_order": 4
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000006",
+    "section": "skills",
+    "title": "Packet Tracer",
+    "category": "Systems & Networking",
+    "summary": "",
+    "asset_url": "assets/icons/packet_tracer_256x256.png",
+    "published": true,
+    "sort_order": 5
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000007",
+    "section": "skills",
+    "title": "C",
+    "category": "Programming & Scripting",
+    "summary": "",
+    "asset_url": "assets/icons/c_256x256.png",
+    "published": true,
+    "sort_order": 6
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000008",
+    "section": "skills",
+    "title": "Python",
+    "category": "Programming & Scripting",
+    "summary": "",
+    "asset_url": "assets/icons/python_256x256.png",
+    "published": true,
+    "sort_order": 7
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000009",
+    "section": "skills",
+    "title": "Bash",
+    "category": "Programming & Scripting",
+    "summary": "",
+    "asset_url": "assets/icons/bash_256x256.png",
+    "published": true,
+    "sort_order": 8
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000020",
+    "section": "certificates",
+    "title": "Endpoint Security",
+    "category": "Course completion",
+    "issuer": "Cisco Networking Academy",
+    "completed_on": "2026-11-09",
+    "summary": "Completed course; not a professional certification.",
+    "asset_url": "assets/certificates/EndpointSecurity.pdf",
+    "published": true,
+    "sort_order": 0
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000021",
+    "section": "certificates",
+    "title": "Networking Devices and Basic Configuration",
+    "category": "Course completion",
+    "issuer": "Cisco Networking Academy",
+    "completed_on": "2026-11-01",
+    "summary": "Completed course; not a professional certification.",
+    "asset_url": "assets/certificates/NetworkingDevicesandBasicConfig.pdf",
+    "published": true,
+    "sort_order": 1
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000022",
+    "section": "certificates",
+    "title": "Networking Basics",
+    "category": "Course completion",
+    "issuer": "Cisco Networking Academy",
+    "completed_on": "2026-04-19",
+    "summary": "Completed course; not a professional certification.",
+    "asset_url": "assets/certificates/NetworkingBasics.pdf",
+    "published": true,
+    "sort_order": 2
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000023",
+    "section": "certificates",
+    "title": "Introduction to Cybersecurity",
+    "category": "Course completion",
+    "issuer": "Cisco Networking Academy",
+    "completed_on": "2026-04-07",
+    "summary": "Completed course; not a professional certification.",
+    "asset_url": "assets/certificates/Introduction_to_Cybersecurity.pdf",
+    "published": true,
+    "sort_order": 3
+  }
+]

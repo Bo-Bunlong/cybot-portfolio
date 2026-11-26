@@ -1,0 +1,25 @@
+# Everything the public site does not need at runtime.
+# The deployed artifact is: index.html + css/ + js/ + assets/ + data/.
+# Vercel uses gitignore syntax here; these paths stay in the repo but are not
+# uploaded, so the local management page, the test suite, the SQL and the
+# 12 MB of preview screenshots never become publicly reachable.
+
+admin.html
+js/admin.js
+backend/
+tests/
+scripts/
+previews/
+runtime/
+.vercel/
+.env*
+API_KEY.txt
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+README.md
+CONTENT_REVIEW.md
+package.json
