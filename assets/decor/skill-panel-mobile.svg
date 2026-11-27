@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="420" viewBox="0 0 650 420" preserveAspectRatio="none">
-  <path d="M5 1H337L356 19H555L573 1H645L649 5V406L645 410H211L195 419H24L1 405V5Z" fill="#0d1b12" stroke="#347b45" stroke-width="1" vector-effect="non-scaling-stroke"/>
-  <path d="M7 5H334L353 23H556" fill="none" stroke="#1b3726" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <path d="M5 1H337L356 19H490L508 1H645L649 5V406L645 410H211L195 419H24L1 405V5Z" fill="#0d1b12" stroke="#347b45" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <path d="M7 5H334L353 23H491" fill="none" stroke="#1b3726" stroke-width="1" vector-effect="non-scaling-stroke"/>
 </svg>
