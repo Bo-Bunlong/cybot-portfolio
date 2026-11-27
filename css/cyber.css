@@ -352,7 +352,10 @@ nav { font-size: 15px; gap: 26px; }
   .facts div { grid-template-columns: 94px minmax(0, 1fr); gap: 9px; }
   .photo-caption { font-size: 10px; }
   .focus-strip { padding: 19px 12px; }
-  .focus-strip p { font-size: 16px; }
+  .focus-strip p { font-size: 15px; }
+  .focus-strip .focus-offensive,
+  .focus-strip .focus-defensive,
+  .focus-strip .focus-purple-group { white-space: nowrap; }
   .focus-strip b { margin-inline: 4px; }
   #skills, #projects, #certificates { padding-block: 55px; }
   #skills h2 { font-size: 32px; }
