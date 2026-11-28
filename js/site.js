@@ -147,9 +147,10 @@ function render(entries){
      const copy = el('div', null, 'experience-entry-copy');
      copy.append(el('span', item.category || group.title, 'tag'), el('h4', item.title));
      if (item.summary) copy.append(el('p', item.summary));
-     const button = el('button', 'View details ↗', 'button outline');
+     const actionLabel = group.title === 'Events & Competitions' ? 'View event details' : 'View role details';
+     const button = el('button', actionLabel, 'button outline');
      button.type = 'button';
-     button.setAttribute('aria-label', `View details for ${item.title}`);
+     button.setAttribute('aria-label', `${actionLabel} for ${item.title}`);
      button.addEventListener('click', () => details(item));
      card.append(copy, button);
      list.append(card);
