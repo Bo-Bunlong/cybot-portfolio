@@ -8,6 +8,8 @@
 .education-card.cut-frame,
 .contact-panel.cut-frame,
 .resume-panel.cut-frame,
+.experience-entry.cut-frame,
+.experience-empty.cut-frame,
 #experience-list .empty-state.cut-frame {
   /* Skills-style recessed shoulder, raised accent tab and lower-left step.
      Fixed corner sizes keep the silhouette crisp on wide and narrow cards. */
