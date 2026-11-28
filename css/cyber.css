@@ -181,11 +181,19 @@ nav { font-size: 15px; gap: 26px; }
 .education-subjects { position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .education-subjects span { font-size: 13px; color: #7cfc00; border: 1px solid #345a4c; background: #122f28; padding: 5px 10px; border-radius: 3px; }
 #experience { padding-top: 38px; }
-#experience-list .empty-state { position: relative; border: 1px solid #3a6253; border-left: 3px solid var(--green); border-radius: 4px 24px 4px 4px; background: linear-gradient(110deg, #112e28ef, #0b1f24dd); padding: 36px 40px; gap: 32px; }
-#experience-list .empty-symbol { width: 84px; height: 84px; flex: 0 0 84px; display: grid; place-items: center; padding: 0; font: 500 24px var(--display); border-color: #46775d; background: #163d2d; border-radius: 4px 16px 4px 16px; }
-#experience-list .empty-state h3 { font-size: 26px; line-height: 1.3; }
-#experience-list .empty-state p { font-size: 17px; }
-#experience-list .empty-state .eyebrow { font-size: 12px; color: #91c6a9; letter-spacing: .1em; }
+#experience-list { display: grid; gap: 34px; }
+.experience-group { display: grid; gap: 15px; min-width: 0; }
+.experience-group-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding-bottom: 12px; border-bottom: 1px solid #315b3b; }
+.experience-group-heading h3 { margin: 0; color: #f1f4f1; font: 700 24px/1.3 var(--display); letter-spacing: -.025em; }
+.experience-group-heading p { margin: 0; color: #9bb9aa; font-size: 14px; text-align: right; }
+.experience-entries { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.experience-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 28px; min-height: 142px; padding: 27px 34px; }
+.experience-entry-copy { min-width: 0; }
+.experience-entry .tag { margin-bottom: 8px; color: #78ded7; border-color: #32665b; background: #0d2824; font-size: 12px; }
+.experience-entry h4 { margin: 0 0 7px; color: #f1f4f1; font: 700 22px/1.35 var(--display); letter-spacing: -.02em; }
+.experience-entry p { max-width: 780px; margin: 0; color: #b8c9c0; font-size: 16px; line-height: 1.65; }
+.experience-entry > .button { white-space: nowrap; }
+.experience-empty { display: flex; align-items: center; min-height: 86px; margin: 0; padding: 22px 30px; color: #b8c9c0; font-size: 15px; line-height: 1.6; }
 
 /* CONNECT — honest placeholders plus a working resume link. */
 .contact-section { padding-top: 50px; padding-bottom: 80px; }
@@ -374,10 +382,12 @@ nav { font-size: 15px; gap: 26px; }
   .education-specialization { font-size: 16px; }
   .education-meta { grid-template-columns: 1fr; gap: 0; padding-top: 14px; }
   .education-meta dd { font-size: 14px; }
-  #experience-list .empty-state { padding: 27px 22px; }
-  #experience-list .empty-symbol { width: 64px; height: 64px; margin-bottom: 20px; }
-  #experience-list .empty-state h3 { font-size: 24px; }
-  #experience-list .empty-state p { font-size: 16px; }
+  .experience-group-heading { display: grid; gap: 5px; }
+  .experience-group-heading h3 { font-size: 21px; }
+  .experience-group-heading p { text-align: left; }
+  .experience-entry { gap: 18px; padding: 24px 26px; }
+  .experience-entry h4 { font-size: 20px; }
+  .experience-entry p { font-size: 15px; }
   .contact-panel { padding: 30px 22px; }
   .contact-copy h2 { font-size: 42px; }
   .contact-copy > p:not(.eyebrow) { font-size: 17px; }
@@ -390,6 +400,11 @@ nav { font-size: 15px; gap: 26px; }
   .back-to-top { font-size: 15px; }
   .footer-main p { font-size: 13px; }
   .footer-bottom { flex-wrap: wrap; gap: 12px; font-size: 14px; }
+}
+@media (max-width: 640px) {
+  .experience-entry { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 22px 23px; }
+  .experience-entry > .button { justify-self: start; }
+  .experience-empty { min-height: 78px; padding: 18px 23px; }
 }
 
 /* ==========================================================================

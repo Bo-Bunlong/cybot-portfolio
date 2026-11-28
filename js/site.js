@@ -132,17 +132,30 @@ function render(entries){
  }
  if(!groups.size)empty(skills,'Skills will appear here.','No skills are currently published.','<>');
  renderProjects(document.querySelector('#project-list'), entries, details);
- const experience = document.querySelector('#experience-list');
- experience.replaceChildren();
- for (const item of entries.filter(x => x.section === 'experience')) {
-   const card = el('article', null, 'panel project-card');
-   card.append(el('span', item.category || 'Experience', 'tag'), el('h3', item.title), el('p', item.summary));
-   const button = el('button', 'View details ↗', 'button outline');
-   button.addEventListener('click', () => details(item));
-   card.append(button);
-   experience.append(card);
+ const experienceEntries = entries.filter(x => x.section === 'experience');
+ const eventCategory = /\b(ctf|capture\s+the\s+flag|event|competition|hackathon|conference|tournament|meetup|challenge)\b/i;
+ const experienceGroups = [
+   {list:'#work-experience-list', title:'Work Experience', empty:'Employment, internships, leadership, and volunteering entries will appear here when I have relevant experience to share.', matches:item=>!eventCategory.test(`${item.category || ''} ${item.title || ''}`)},
+   {list:'#events-experience-list', title:'Events & Competitions', empty:'CTF, competition, and event participation will appear here when I have details to share.', matches:item=>eventCategory.test(`${item.category || ''} ${item.title || ''}`)}
+ ];
+ for (const group of experienceGroups) {
+   const list = document.querySelector(group.list);
+   list.replaceChildren();
+   const items = experienceEntries.filter(group.matches);
+   for (const item of items) {
+     const card = el('article', null, 'experience-entry cut-frame');
+     const copy = el('div', null, 'experience-entry-copy');
+     copy.append(el('span', item.category || group.title, 'tag'), el('h4', item.title));
+     if (item.summary) copy.append(el('p', item.summary));
+     const button = el('button', 'View details ↗', 'button outline');
+     button.type = 'button';
+     button.setAttribute('aria-label', `View details for ${item.title}`);
+     button.addEventListener('click', () => details(item));
+     card.append(copy, button);
+     list.append(card);
+   }
+   if (!items.length) list.append(el('p', group.empty, 'experience-empty cut-frame'));
  }
- if (!experience.children.length) empty(experience, 'Looking for my first opportunity.', 'No employment or leadership entries are listed in my resume. I’m seeking an internship to apply my learning and build experience.', '[ + ]');
 
  renderCertificates(document.querySelector('#certificate-list'), entries, certificatePreviews, openCertificate);
  pageMotion.refresh();
